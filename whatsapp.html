@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-123456789"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-123456789');
+</script>
+
+<style>
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+.whatsapp-btn img {
+    width: 56px;
+    height: 56px;
+}
+</style>
+</head>
+
+<body>
+
+<a href="https://wa.me/966568138307"
+   class="whatsapp-btn"
+   target="_blank"
+   onclick="gtag('event','conversion',{'send_to':'AW-123456789/AbCdEfGhIj'});">
+
+    <img src="https://img.icons8.com/color/96/000000/whatsapp.png" alt="WhatsApp">
+</a>
+
+</body>
+</html>
